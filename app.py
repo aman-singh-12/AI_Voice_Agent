@@ -762,6 +762,8 @@ async def root():
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     port = int(os.getenv("PORT", 8001))
     host = os.getenv("HOST", "0.0.0.0")
     print(f"Voice AI Agent Server running at http://localhost:{port}")
